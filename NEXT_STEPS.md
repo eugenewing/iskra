@@ -4,7 +4,7 @@ NEXT STEPS — ISkRa
 
 Список задач:
 
-[ ] 1. Создать базовую структуру Maven multi-module проекта (parent pom, модули: server, client).
+[ ] 1. Утвердить api контракт в API_CONTRACT.md.
 [ ] 2. Добавить зависимости в server/pom.xml: Servlet API, HikariCP, PostgreSQL Driver, SLF4J + Logback.
 [ ] 3. Добавить web.xml и WebListener для инициализации сервера и логирования старта в внешний файл; добавить чтение простого конфигурационного файла (server/config/app.properties).
 [ ] 4. Реализовать DAO слой: настройки подключения HikariCP и базовые DAO для сущностей (Item, Room, Person).
